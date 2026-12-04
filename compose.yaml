@@ -1,0 +1,47 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - back-net
+
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: clothing_redis
+    volumes:
+      - db_data:/var/lib/postgresql
+    networks:
+      - back-net
+
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    networks:
+      - back-net
+      - front-net
+    depends_on:
+      - db
+      - redis
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    networks:
+      - front-net
+    depends_on:
+      - backend
+
+volumes:
+  db_data:
+
+networks:
+  front-net:
+    driver: bridge
+  back-net:
+    driver: bridge

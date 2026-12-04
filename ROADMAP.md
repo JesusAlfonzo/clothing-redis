@@ -64,11 +64,11 @@ Ve marcando cada casilla (`[x]`) a medida que avances. No pases de fase hasta cu
 ### Fase 1: Entorno Base e Infraestructura en Docker
 **Meta:** Tener PostgreSQL y Redis corriendo aislados y accesibles desde tu máquina, y tu repositorio Git inicializado.
 
-- [ ] Inicializar repositorio Git en la raíz y configurar un `.gitignore` adecuado para Node, entornos `.env` y artefactos de compilación.
-- [ ] Crear la estructura vacía de carpetas `backend/` y `frontend/`.
-- [ ] Escribir desde cero tu archivo de Docker Compose en la raíz con dos servicios: **PostgreSQL** y **Redis**.
-- [ ] Configurar volúmenes persistentes en Docker para no perder tus datos al apagar contenedores y exponer sus puertos locales estándar.
-- [ ] Levantar los contenedores y conectarte a Redis desde tu terminal para lanzar tu primer `PING` manual.
+- [x] Inicializar repositorio Git en la raíz y configurar un `.gitignore` adecuado para Node, entornos `.env` y artefactos de compilación.
+- [x] Crear la estructura vacía de carpetas `backend/` y `frontend/`.
+- [x] Escribir desde cero tu archivo de Docker Compose en la raíz con dos servicios: **PostgreSQL** y **Redis**.
+- [x] Configurar volúmenes persistentes en Docker para no perder tus datos al apagar contenedores y exponer sus puertos locales estándar.
+- [x] Levantar los contenedores y conectarte a Redis desde tu terminal para lanzar tu primer `PING` manual.
 
 **Qué investigar por tu cuenta:**
 - Sintaxis básica de servicios, puertos, variables de entorno y `volumes` en [Docker Compose Docs](https://docs.docker.com/compose/).

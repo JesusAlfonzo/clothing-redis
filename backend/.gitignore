@@ -1,0 +1,39 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Variables de entorno (nunca subir credenciales reales)
+.env
+.env.local
+.env.*.local
+
+# Builds y salidas compiladas (TypeScript, bundles, etc.)
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs y archivos de depuración
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cobertura de tests y caché
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+
+# Archivos temporales y del sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Editores (mantén configuraciones compartidas si trabajas en equipo)
+.vscode/
+.zed/
+.idea/
